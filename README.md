@@ -1,8 +1,6 @@
 # 🤖 Lucas Gabriel
 
-**`Desenvolvedor FullStack`**
-
-Me chamo Lucas Gabriel de Oliveira, nascido no ano 2000 e sou natural de São Paulo. Atualmente, estou cursando Análise e Desenvolvimento de Sistemas no Centro Universitário UNINTER e atuo como Desenvolvedor Fullstack Junior pela TeamSoft Technology and Systems.
+Full Stack Developer at TeamSoft | TypeScript, React, Next.js, React Native, Node.js | Based in São Paulo, Brazil 🇧🇷 | CEFR C2 English
 
 <p align="left">
     <a href="https://github.com/lucazgbrl?tab=repositories&sort=stargazers">
@@ -23,7 +21,7 @@ Me chamo Lucas Gabriel de Oliveira, nascido no ano 2000 e sou natural de São Pa
 
 ---
 
-### 🤖 Linguagens e Tecnologias
+### 🤖 My Stacks
 
 <img 
     align="left" 
@@ -125,7 +123,7 @@ Me chamo Lucas Gabriel de Oliveira, nascido no ano 2000 e sou natural de São Pa
 <br/>
 <br/>
 
-### 📊 Estatísticas
+### 📊 Stats
 
 <p>
   <img 
