@@ -2,7 +2,7 @@
 
 **`Desenvolvedor FullStack`**
 
-Me chamo Lucas Gabriel de Oliveira, tenho 25 anos e sou natural de São Paulo. Atualmente, estou cursando Análise e Desenvolvimento de Sistemas no Centro Universitário UNINTER e atuo como Desenvolvedor Fullstack Junior pela TeamSoft Technology and Systems.
+Me chamo Lucas Gabriel de Oliveira, nascido no ano 2000 e sou natural de São Paulo. Atualmente, estou cursando Análise e Desenvolvimento de Sistemas no Centro Universitário UNINTER e atuo como Desenvolvedor Fullstack Junior pela TeamSoft Technology and Systems.
 
 <p align="left">
     <a href="https://github.com/lucazgbrl?tab=repositories&sort=stargazers">
